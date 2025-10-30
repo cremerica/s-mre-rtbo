@@ -1,0 +1,16 @@
+openapi: 3.0.1
+info:
+  title: s mre rtbo
+  description: Repository for Flask Application. Created Automatically!!
+  x-cortex-tag: s-mre-rtbo
+  x-cortex-git:
+    github:
+      repository: cremerica/s-mre-rtbo
+  x-cortex-owners:
+  - email: fernando.cremer@cortex.io
+    type: EMAIL
+  x-cortex-service-groups:
+  - flask
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.2
+    cortex-generated-timestamp: 2025-10-30T18:11:39.191993586
